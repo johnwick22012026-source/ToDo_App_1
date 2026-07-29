@@ -1,3 +1,5 @@
+Jira Project: ToDO_App_1 (key: TODOA1)
+
 # Architecture & Design Document — TODO Notes SPA
 
 Target stack
